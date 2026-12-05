@@ -43,7 +43,7 @@ This project investigates whether fast-tracked investments granted under Egypt's
 ## Team Members & Roles
 
 * **Shahd Bahi** — Team Leader & Data Cleaning
-* **Youssif** — Data Modeling
+* **Youssif** — Data Scraping & Data Modeling
 * **Hamdy** — DAX
 * **Jana** — Initial Dashboards
 * **Rana** — Final Dashboards & UI/UX Design
