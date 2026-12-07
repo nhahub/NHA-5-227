@@ -1,0 +1,49 @@
+Profile_Key,Profile_Type,Gender,Age_Group,Education_Level
+1,Gender only,Total,All,All
+2,Gender only,Male,All,All
+3,Gender only,Female,All,All
+4,Age group,Total,15-19,All
+5,Age group,Total,20-24,All
+6,Age group,Total,25-29,All
+7,Age group,Total,30-39,All
+8,Age group,Total,40-49,All
+9,Age group,Total,50-59,All
+10,Age group,Total,60-64,All
+11,Age group,Total,65+,All
+12,Age group,Male,15-19,All
+13,Age group,Male,20-24,All
+14,Age group,Male,25-29,All
+15,Age group,Male,30-39,All
+16,Age group,Male,40-49,All
+17,Age group,Male,50-59,All
+18,Age group,Male,60-64,All
+19,Age group,Male,65+,All
+20,Age group,Female,15-19,All
+21,Age group,Female,20-24,All
+22,Age group,Female,25-29,All
+23,Age group,Female,30-39,All
+24,Age group,Female,40-49,All
+25,Age group,Female,50-59,All
+26,Age group,Female,60-64,All
+27,Age group,Female,65+,All
+28,Education,Total,All,Illiterate
+29,Education,Total,All,Read & write
+30,Education,Total,All,Less than intermediate
+31,Education,Total,All,General/Azhari secondary
+32,Education,Total,All,Technical secondary
+33,Education,Total,All,Above intermediate
+34,Education,Total,All,University & higher
+35,Education,Male,All,Illiterate
+36,Education,Male,All,Read & write
+37,Education,Male,All,Less than intermediate
+38,Education,Male,All,General/Azhari secondary
+39,Education,Male,All,Technical secondary
+40,Education,Male,All,Above intermediate
+41,Education,Male,All,University & higher
+42,Education,Female,All,Illiterate
+43,Education,Female,All,Read & write
+44,Education,Female,All,Less than intermediate
+45,Education,Female,All,General/Azhari secondary
+46,Education,Female,All,Technical secondary
+47,Education,Female,All,Above intermediate
+48,Education,Female,All,University & higher
