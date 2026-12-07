@@ -48,7 +48,7 @@ This project investigates whether fast-tracked investments granted under Egypt's
 * **Jana** — Initial Dashboards
 * **Rana** — Final Dashboards & UI/UX Design
 
-!(https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_1261_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_1261_app.powerbi.com.jpeg?raw=true)
 
 ## Repository Structure
 
