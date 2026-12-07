@@ -48,13 +48,21 @@ This project investigates whether fast-tracked investments granted under Egypt's
 * **Jana** — Initial Dashboards
 * **Rana** — Final Dashboards & UI/UX Design
 
-![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_1261_app.powerbi.com.jpeg?raw=true)
-![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12616_app.powerbi.com.jpeg?raw=true)
-
-
 ## Repository Structure
 
 * `01_Data_and_Scripts/` — Python and SQL scripts / data pipeline files
 * `02_PowerBI_Dashboard/` — Power BI `.pbix` file and dashboard assets
 * `03_Presentation_and_Media/` — Final presentation slides and infographic
 * `04_Documentation/` — Project documentation and proposal files
+* 
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_1261_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12616_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12628_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12628_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12643_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12654_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12720_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12731_app.powerbi.com.jpeg?raw=true)
+![](https://github.com/nhahub/NHA-5-227/blob/main/Screenshot_7-12-2026_12744_app.powerbi.com.jpeg?raw=true)
+
+ 
